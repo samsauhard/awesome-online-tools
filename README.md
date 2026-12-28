@@ -75,6 +75,10 @@
 - [QR Code Generator](https://www.qr-code-generator.com) - Create QR codes.
 - [1Password Generator](https://1password.com/password-generator/) - Secure password generator.
 
+## File Converters
+
+- [Convrts](https://convrts.cc) - Free file converter for images, PDF, Word, Excel and PowerPoint. No sign-up, no watermark.
+
 ## Contributing
 
 Your contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
